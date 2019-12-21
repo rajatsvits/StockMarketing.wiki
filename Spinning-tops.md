@@ -1,0 +1,2 @@
+1. Candles ginki shadow lanbi ho unhai spinnig tops kehate hai. It doesn't matter its green or red: Iska matalab hai na buyers na sellers is section ko dominate karna chahate hai. 
+* Note: the body should be small. this a sign of reversal candle as buyers are not interested and sellers are waiting. ie, if the trend is down, it has the capability to go up and if the trend is up it has the capability to go down. **image
