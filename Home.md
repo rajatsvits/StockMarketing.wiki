@@ -2,7 +2,7 @@ Welcome to the Rajat StockMarketing wiki!
 
 ### Important 
 <br>[[Application Architecture ]]
-<br>[[1. Candle Stick pattern]]<br>[[2. Spinning Tops]]<br>[[3. Marubozu]]<br>[[4. Dozi]]<br>[[5. Ng Build test deployment]]
+<br>[[1. Candle Stick Basic]]<br>[[2. Spinning Tops]]<br>[[3. Marubozu]]<br>[[4. Dozi]]<br>[[5. Ng Build test deployment]]
 
 ### Module 1-3
 <br>[[1. Boiler Plate File]]<br>[[2. Version]]<br>[[3. Advantages]]<br>[[4. File in ES2015 and import to angular]]
