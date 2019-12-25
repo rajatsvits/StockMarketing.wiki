@@ -1,7 +1,6 @@
 Welcome to the Rajat StockMarketing wiki!
 
 ### Important 
-<br>[[Application Architecture ]]
 <br>[[1. Candle Stick Basic]]<br>[[2. Spinning Tops]]<br>[[3. Marubozu]]<br>[[4. Dozi]]<br>[[5. Hammer]]
 <br>[[6. Inverted Hammer or shooting stars]]<br>[[7. Bullish Engulfing]]<br>[[8. Bearish Engulfing]]
 <br>[[9. Tweezer Tops and bottoms]]<br>[[10. Morning star]]<br>[[11. Evening star]]
