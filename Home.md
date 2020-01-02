@@ -1,7 +1,7 @@
 Welcome to the Rajat StockMarketing wiki!
 
 ### Important 
-<summary>Candle Stick</summary>
+<summary>Candle Stick
 <details>
 <br>[[1. Candle Stick Basic]]<br>[[2. Spinning Tops]]<br>[[3. Marubozu]]<br>[[4. Dozi]]<br>[[5. Hammer]]
 <br>[[6. Inverted Hammer or shooting stars]]<br>[[7. Bullish Engulfing]]<br>[[8. Bearish Engulfing]]
@@ -9,3 +9,4 @@ Welcome to the Rajat StockMarketing wiki!
 <br>[[12. 3 Black Crows]]<br>[[13. 3 White Soldiers]]<br>[[14. 3 Inside Up]]<br>[[15. 3 Inside down]]
 <br>[[16. Bullish Kicker]]<br>[[17. Bearish Kicker]]<br>[[18. Bulish Harami)]]<br>[[19. Bearish Harami]]<br>[[20. Dark Cloud]]
 </details>
+</summary>
