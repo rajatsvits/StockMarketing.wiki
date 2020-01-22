@@ -20,3 +20,8 @@ Welcome to the Rajat StockMarketing wiki!
 <br>[[12. 3 Black Crows]]<br>[[13. 3 White Soldiers]]<br>[[14. 3 Inside Up]]<br>[[15. 3 Inside down]]
 <br>[[16. Bullish Kicker]]<br>[[17. Bearish Kicker]]<br>[[18. Bulish Harami)]]<br>[[19. Bearish Harami]]<br>[[20. Dark Cloud]]
 </details>
+
+<details>
+<summary>Swing Trading</summary>
+<br>[[1. What is swing trading]]
+</details>
