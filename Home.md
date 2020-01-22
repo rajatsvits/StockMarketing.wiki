@@ -23,5 +23,5 @@ Welcome to the Rajat StockMarketing wiki!
 
 <details>
 <summary>Swing Trading</summary>
-<br>[[1. What is swing trading]]
+<br>[[1. What is swing trading]]<br>[[2. Side wave market]]
 </details>
