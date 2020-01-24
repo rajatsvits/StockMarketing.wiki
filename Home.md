@@ -23,6 +23,7 @@ Welcome to the Rajat StockMarketing wiki!
 
 
 <summary>Future/FNO/Derivatives</summary>
+https://www.youtube.com/watch?v=J0PxK23ffbg&list=PL3cFiqLUjlYN0ED0IEoROUm-CFB-os_2V
 <br>[[1. Why the are called derivatives]]<br>[[2. Spinning Tops]]<br>[[3. Marubozu]]<br>[[4. Dozi]]<br>[[5. Hammer]]
 
 <details>
