@@ -1,6 +1,8 @@
 Welcome to the Rajat StockMarketing wiki!
 
 ### Important 
+<br>[[1. References]]
+<br>[[2. Must know]]
 <details>
 <summary>Candle Stick</summary>
 <br>[[1. Candle Stick Basic]]<br>[[2. Spinning Tops]]<br>[[3. Marubozu]]<br>[[4. Dozi]]<br>[[5. Hammer]]
@@ -23,7 +25,7 @@ Welcome to the Rajat StockMarketing wiki!
 
 
 <summary>Future/FNO/Derivatives</summary>
-<br>[[1. References]]
+
 <br>[[1. Why the are called derivatives]]<br>[[2. Future Contract]]<br>[[3. Marubozu]]<br>[[4. Dozi]]<br>[[5. Hammer]]
 
 <details>
