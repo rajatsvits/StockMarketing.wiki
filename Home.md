@@ -24,7 +24,7 @@ Welcome to the Rajat StockMarketing wiki!
 
 <summary>Future/FNO/Derivatives</summary>
 <br>[[1. References]]
-<br>[[1. Why the are called derivatives]]<br>[[2. Spinning Tops]]<br>[[3. Marubozu]]<br>[[4. Dozi]]<br>[[5. Hammer]]
+<br>[[1. Why the are called derivatives]]<br>[[2. Future Contract]]<br>[[3. Marubozu]]<br>[[4. Dozi]]<br>[[5. Hammer]]
 
 <details>
 <summary>Swing Trading</summary>
