@@ -23,10 +23,10 @@ Welcome to the Rajat StockMarketing wiki!
 <br>[[16. Bullish Kicker]]<br>[[17. Bearish Kicker]]<br>[[18. Bulish Harami)]]<br>[[19. Bearish Harami]]<br>[[20. Dark Cloud]]
 </details>
 
-
+<details>
 <summary>Future/FNO/Derivatives</summary>
-
 <br>[[1. Why the are called derivatives]]<br>[[2. Future Contract and forward contract]]<br>[[3. What if we need contract for more than 3 month]]<br>[[4. How to use future contract]]<br>[[5. M2M[Mark to mark] margin]]<br>[[6. Open Interest]]
+</details>
 
 <details>
 <summary>Swing Trading</summary>
