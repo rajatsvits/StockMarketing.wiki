@@ -26,7 +26,7 @@ Welcome to the Rajat StockMarketing wiki!
 
 <summary>Future/FNO/Derivatives</summary>
 
-<br>[[1. Why the are called derivatives]]<br>[[2. Future Contract and forward contract]]<br>[[3. What if we need contract for more than 3 month]]<br>[[4. How to use future contract]]<br>[[5. M2M margin]]<br>[[6. Open Interest]]
+<br>[[1. Why the are called derivatives]]<br>[[2. Future Contract and forward contract]]<br>[[3. What if we need contract for more than 3 month]]<br>[[4. How to use future contract]]<br>[[5. M2M[Mark to mark] margin]]<br>[[6. Open Interest]]
 
 <details>
 <summary>Swing Trading</summary>
