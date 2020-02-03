@@ -12,8 +12,10 @@ Welcome to the Rajat StockMarketing wiki!
 <br>[[16. Bullish Kicker]]<br>[[17. Bearish Kicker]]<br>[[18. Bulish Harami]]<br>[[19. Bearish Harami]]<br>[[20. Piercing Pattern]]<br>[[21. Dark Cloud]]
 </details>
 
-
-
+<details>
+<summary>Intraday Stock Selection</summary>
+<br>[[1. OHL Strategy]]<br>[[2. Spinning Tops]]<br>[[3. Marubozu]]
+</details>
 
 <summary>Options</summary>
 <br>[[1. In the money]]
